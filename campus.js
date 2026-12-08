@@ -55,7 +55,7 @@
           : (r.body && r.body.detail) || 'That didn’t send. Please try again.', true);
         button.disabled = false;
       }).catch(function () {
-        say('That didn’t send. Check your connection and try again, or email careeros.info@gmail.com.', true);
+        say('That didn’t send. Check your connection and try again, or email info@noetracareers.com.', true);
         button.disabled = false;
       });
     });
